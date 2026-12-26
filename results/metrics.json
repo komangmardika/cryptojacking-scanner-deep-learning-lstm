@@ -1,0 +1,686 @@
+{
+ "Rule-CPU>50%": {
+  "precision": 0.3360655737704918,
+  "recall": 0.4034440344403444,
+  "f1": 0.36668529904974845,
+  "fpr": 0.01939422961810128,
+  "tp": 328,
+  "fp": 648,
+  "fn": 485,
+  "tn": 32764,
+  "threshold": 0.5,
+  "scenarios": {
+   "S1_full_cpu": {
+    "recall": 1.0,
+    "n": 118
+   },
+   "S2_throttle_50": {
+    "recall": 0.6694915254237288,
+    "n": 118
+   },
+   "S2_throttle_25": {
+    "recall": 0.4033333333333333,
+    "n": 300
+   },
+   "S2_throttle_10": {
+    "recall": 0.0,
+    "n": 70
+   },
+   "S3_paused_login": {
+    "recall": 0.04830917874396135,
+    "n": 207
+   },
+   "S4_kernel_name": {
+    "recall": 0.35454545454545455,
+    "n": 550
+   },
+   "S4_service_fileless": {
+    "recall": 0.6612021857923497,
+    "n": 183
+   },
+   "S4_service_installed": {
+    "recall": 0.15,
+    "n": 80
+   },
+   "S5_fpr_benign_heavy": {
+    "fpr": 0.3198051948051948,
+    "n": 1232
+   },
+   "S5_fpr_all_benign": {
+    "fpr": 0.01939422961810128,
+    "n": 33412
+   },
+   "S5_false_positive_processes": [
+    "ab",
+    "cc1",
+    "python3",
+    "redis-benchmark",
+    "stress-ng-cpu",
+    "xz"
+   ]
+  },
+  "latency": {
+   "detected_instances": 7,
+   "instances": 13,
+   "median_s": 20.070000171661377
+  }
+ },
+ "Rule-Masquerade": {
+  "precision": 0.5708722741433022,
+  "recall": 0.9015990159901599,
+  "f1": 0.6990939437291369,
+  "fpr": 0.016491081048725008,
+  "tp": 733,
+  "fp": 551,
+  "fn": 80,
+  "tn": 32861,
+  "threshold": 0.5,
+  "scenarios": {
+   "S1_full_cpu": {
+    "recall": 1.0,
+    "n": 118
+   },
+   "S2_throttle_50": {
+    "recall": 0.5677966101694916,
+    "n": 118
+   },
+   "S2_throttle_25": {
+    "recall": 1.0,
+    "n": 300
+   },
+   "S2_throttle_10": {
+    "recall": 1.0,
+    "n": 70
+   },
+   "S3_paused_login": {
+    "recall": 0.8599033816425121,
+    "n": 207
+   },
+   "S4_kernel_name": {
+    "recall": 1.0,
+    "n": 550
+   },
+   "S4_service_fileless": {
+    "recall": 1.0,
+    "n": 183
+   },
+   "S4_service_installed": {
+    "recall": 0.0,
+    "n": 80
+   },
+   "S5_fpr_benign_heavy": {
+    "fpr": 0.0,
+    "n": 1232
+   },
+   "S5_fpr_all_benign": {
+    "fpr": 0.016491081048725008,
+    "n": 33412
+   },
+   "S5_false_positive_processes": [
+    "queue-worker"
+   ]
+  },
+  "latency": {
+   "detected_instances": 12,
+   "instances": 13,
+   "median_s": 20.080000042915344
+  }
+ },
+ "IsolationForest": {
+  "precision": 0.21229586935638808,
+  "recall": 0.27183271832718325,
+  "f1": 0.238403451995685,
+  "fpr": 0.024542080689572608,
+  "tp": 221,
+  "fp": 820,
+  "fn": 592,
+  "tn": 32592,
+  "roc_auc": 0.8998275508913355,
+  "pr_auc": 0.14825395786362147,
+  "threshold": 0.5380723123568503,
+  "scenarios": {
+   "S1_full_cpu": {
+    "recall": 0.9576271186440678,
+    "n": 118
+   },
+   "S2_throttle_50": {
+    "recall": 0.5677966101694916,
+    "n": 118
+   },
+   "S2_throttle_25": {
+    "recall": 0.11,
+    "n": 300
+   },
+   "S2_throttle_10": {
+    "recall": 0.0,
+    "n": 70
+   },
+   "S3_paused_login": {
+    "recall": 0.03864734299516908,
+    "n": 207
+   },
+   "S4_kernel_name": {
+    "recall": 0.25636363636363635,
+    "n": 550
+   },
+   "S4_service_fileless": {
+    "recall": 0.4371584699453552,
+    "n": 183
+   },
+   "S4_service_installed": {
+    "recall": 0.0,
+    "n": 80
+   },
+   "S5_fpr_benign_heavy": {
+    "fpr": 0.19155844155844157,
+    "n": 1232
+   },
+   "S5_fpr_all_benign": {
+    "fpr": 0.024542080689572608,
+    "n": 33412
+   },
+   "S5_false_positive_processes": [
+    "ab",
+    "cc1",
+    "containerd",
+    "dockerd",
+    "java",
+    "nginx",
+    "python",
+    "redis-benchmark",
+    "redis-server",
+    "xz"
+   ]
+  },
+  "latency": {
+   "detected_instances": 5,
+   "instances": 13,
+   "median_s": 20.049999952316284
+  }
+ },
+ "RandomForest": {
+  "precision": 1.0,
+  "recall": 0.4489544895448955,
+  "f1": 0.6196943972835314,
+  "fpr": 0.0,
+  "tp": 365,
+  "fp": 0,
+  "fn": 448,
+  "tn": 33412,
+  "roc_auc": 1.0,
+  "pr_auc": 1.0,
+  "threshold": 0.97,
+  "scenarios": {
+   "S1_full_cpu": {
+    "recall": 0.9152542372881356,
+    "n": 118
+   },
+   "S2_throttle_50": {
+    "recall": 0.5677966101694916,
+    "n": 118
+   },
+   "S2_throttle_25": {
+    "recall": 0.6333333333333333,
+    "n": 300
+   },
+   "S2_throttle_10": {
+    "recall": 0.0,
+    "n": 70
+   },
+   "S3_paused_login": {
+    "recall": 0.0,
+    "n": 207
+   },
+   "S4_kernel_name": {
+    "recall": 0.45636363636363636,
+    "n": 550
+   },
+   "S4_service_fileless": {
+    "recall": 0.6229508196721312,
+    "n": 183
+   },
+   "S4_service_installed": {
+    "recall": 0.0,
+    "n": 80
+   },
+   "S5_fpr_benign_heavy": {
+    "fpr": 0.0,
+    "n": 1232
+   },
+   "S5_fpr_all_benign": {
+    "fpr": 0.0,
+    "n": 33412
+   },
+   "S5_false_positive_processes": []
+  },
+  "latency": {
+   "detected_instances": 7,
+   "instances": 13,
+   "median_s": 20.070000171661377
+  }
+ },
+ "LSTM (dyn+static)": {
+  "precision": 1.0,
+  "recall": 0.7933579335793358,
+  "f1": 0.8847736625514403,
+  "fpr": 0.0,
+  "tp": 645,
+  "fp": 0,
+  "fn": 168,
+  "tn": 33412,
+  "roc_auc": 0.9894465482126388,
+  "pr_auc": 0.8641958044086593,
+  "threshold": 0.885923445224762,
+  "scenarios": {
+   "S1_full_cpu": {
+    "recall": 1.0,
+    "n": 118
+   },
+   "S2_throttle_50": {
+    "recall": 0.9661016949152542,
+    "n": 118
+   },
+   "S2_throttle_25": {
+    "recall": 0.9566666666666667,
+    "n": 300
+   },
+   "S2_throttle_10": {
+    "recall": 0.9857142857142858,
+    "n": 70
+   },
+   "S3_paused_login": {
+    "recall": 0.2753623188405797,
+    "n": 207
+   },
+   "S4_kernel_name": {
+    "recall": 0.7472727272727273,
+    "n": 550
+   },
+   "S4_service_fileless": {
+    "recall": 0.9726775956284153,
+    "n": 183
+   },
+   "S4_service_installed": {
+    "recall": 0.7,
+    "n": 80
+   },
+   "S5_fpr_benign_heavy": {
+    "fpr": 0.0,
+    "n": 1232
+   },
+   "S5_fpr_all_benign": {
+    "fpr": 0.0,
+    "n": 33412
+   },
+   "S5_false_positive_processes": []
+  },
+  "latency": {
+   "detected_instances": 13,
+   "instances": 13,
+   "median_s": 20.070000171661377
+  }
+ },
+ "LSTM (dyn only)": {
+  "precision": 0.9906976744186047,
+  "recall": 0.7859778597785978,
+  "f1": 0.8765432098765432,
+  "fpr": 0.00017957620016760445,
+  "tp": 639,
+  "fp": 6,
+  "fn": 174,
+  "tn": 33406,
+  "roc_auc": 0.9995770314161899,
+  "pr_auc": 0.9882710005547644,
+  "threshold": 0.992974042892456,
+  "scenarios": {
+   "S1_full_cpu": {
+    "recall": 1.0,
+    "n": 118
+   },
+   "S2_throttle_50": {
+    "recall": 0.9745762711864406,
+    "n": 118
+   },
+   "S2_throttle_25": {
+    "recall": 0.9166666666666666,
+    "n": 300
+   },
+   "S2_throttle_10": {
+    "recall": 0.9857142857142858,
+    "n": 70
+   },
+   "S3_paused_login": {
+    "recall": 0.2995169082125604,
+    "n": 207
+   },
+   "S4_kernel_name": {
+    "recall": 0.7436363636363637,
+    "n": 550
+   },
+   "S4_service_fileless": {
+    "recall": 0.9344262295081968,
+    "n": 183
+   },
+   "S4_service_installed": {
+    "recall": 0.7375,
+    "n": 80
+   },
+   "S5_fpr_benign_heavy": {
+    "fpr": 0.0,
+    "n": 1232
+   },
+   "S5_fpr_all_benign": {
+    "fpr": 0.00017957620016760445,
+    "n": 33412
+   },
+   "S5_false_positive_processes": [
+    "stress-ng-cpu"
+   ]
+  },
+  "latency": {
+   "detected_instances": 13,
+   "instances": 13,
+   "median_s": 20.070000171661377
+  }
+ },
+ "_threshold_sensitivity": {
+  "RandomForest": {
+   "seed0": {
+    "val_thr": 0.985,
+    "f1_val_thr": 0.6138107416879796,
+    "recall_val_thr": 0.44280442804428044,
+    "fpr_val_thr": 0.0,
+    "f1_0.5": 0.9850187265917603,
+    "recall_0.5": 0.9704797047970479,
+    "precision_0.5": 1.0,
+    "fpr_0.5": 0.0
+   },
+   "seed1": {
+    "val_thr": 0.9829183535762482,
+    "f1_val_thr": 0.6090675791274593,
+    "recall_val_thr": 0.43788437884378845,
+    "fpr_val_thr": 0.0,
+    "f1_0.5": 0.98375,
+    "recall_0.5": 0.968019680196802,
+    "precision_0.5": 1.0,
+    "fpr_0.5": 0.0
+   },
+   "seed2": {
+    "val_thr": 0.97,
+    "f1_val_thr": 0.6196943972835314,
+    "recall_val_thr": 0.4489544895448955,
+    "fpr_val_thr": 0.0,
+    "f1_0.5": 0.98375,
+    "recall_0.5": 0.968019680196802,
+    "precision_0.5": 1.0,
+    "fpr_0.5": 0.0
+   }
+  },
+  "LSTM (dyn+static)": {
+   "seed0": {
+    "val_thr": 0.9920576214790344,
+    "f1_val_thr": 0.8191721132897604,
+    "recall_val_thr": 0.6937269372693727,
+    "fpr_val_thr": 0.0,
+    "f1_0.5": 0.7576887232059646,
+    "recall_0.5": 1.0,
+    "precision_0.5": 0.6099024756189048,
+    "fpr_0.5": 0.015563270681192386
+   },
+   "seed1": {
+    "val_thr": 0.9774764180183411,
+    "f1_val_thr": 0.8114035087719298,
+    "recall_val_thr": 0.6826568265682657,
+    "fpr_val_thr": 0.0,
+    "f1_0.5": 0.6847492323439099,
+    "recall_0.5": 0.8228782287822878,
+    "precision_0.5": 0.5863277826468011,
+    "fpr_0.5": 0.014126661079851551
+   },
+   "seed2": {
+    "val_thr": 0.885923445224762,
+    "f1_val_thr": 0.8847736625514403,
+    "recall_val_thr": 0.7933579335793358,
+    "fpr_val_thr": 0.0,
+    "f1_0.5": 0.673458991339786,
+    "recall_0.5": 0.8130381303813038,
+    "precision_0.5": 0.5747826086956521,
+    "fpr_0.5": 0.014635460313659763
+   }
+  },
+  "LSTM (dyn only)": {
+   "seed0": {
+    "val_thr": 0.9819137454032898,
+    "f1_val_thr": 0.7815126050420168,
+    "recall_val_thr": 0.8007380073800738,
+    "fpr_val_thr": 0.00604573207230935,
+    "f1_0.5": 0.8817787418655098,
+    "recall_0.5": 1.0,
+    "precision_0.5": 0.7885548011639185,
+    "fpr_0.5": 0.006524601939422962
+   },
+   "seed1": {
+    "val_thr": 0.981131911277771,
+    "f1_val_thr": 0.6549039958484691,
+    "recall_val_thr": 0.7761377613776138,
+    "fpr_val_thr": 0.014455884113492159,
+    "f1_0.5": 0.6331417624521073,
+    "recall_0.5": 0.8130381303813038,
+    "precision_0.5": 0.5184313725490196,
+    "fpr_0.5": 0.018376631150484855
+   },
+   "seed2": {
+    "val_thr": 0.992974042892456,
+    "f1_val_thr": 0.8765432098765432,
+    "recall_val_thr": 0.7859778597785978,
+    "fpr_val_thr": 0.00017957620016760445,
+    "f1_0.5": 0.9049479166666666,
+    "recall_0.5": 0.8548585485854858,
+    "precision_0.5": 0.9612724757952974,
+    "fpr_0.5": 0.0008380222674488208
+   }
+  }
+ },
+ "Hybrid LSTM+Rule": {
+  "precision": 0.5888059701492537,
+  "recall": 0.9704797047970479,
+  "f1": 0.7329307942405945,
+  "fpr": 0.016491081048725008,
+  "tp": 789,
+  "fp": 551,
+  "fn": 24,
+  "tn": 32861,
+  "threshold": 0.5,
+  "scenarios": {
+   "S1_full_cpu": {
+    "recall": 1.0,
+    "n": 118
+   },
+   "S2_throttle_50": {
+    "recall": 0.9661016949152542,
+    "n": 118
+   },
+   "S2_throttle_25": {
+    "recall": 1.0,
+    "n": 300
+   },
+   "S2_throttle_10": {
+    "recall": 1.0,
+    "n": 70
+   },
+   "S3_paused_login": {
+    "recall": 0.9033816425120773,
+    "n": 207
+   },
+   "S4_kernel_name": {
+    "recall": 1.0,
+    "n": 550
+   },
+   "S4_service_fileless": {
+    "recall": 1.0,
+    "n": 183
+   },
+   "S4_service_installed": {
+    "recall": 0.7,
+    "n": 80
+   },
+   "S5_fpr_benign_heavy": {
+    "fpr": 0.0,
+    "n": 1232
+   },
+   "S5_fpr_all_benign": {
+    "fpr": 0.016491081048725008,
+    "n": 33412
+   },
+   "S5_false_positive_processes": [
+    "queue-worker"
+   ]
+  },
+  "latency": {
+   "detected_instances": 13,
+   "instances": 13,
+   "median_s": 20.070000171661377
+  }
+ },
+ "_explain": {
+  "lstm_permutation_importance": {
+   "dyn:cpu_pct": 0.4074779216797788,
+   "dyn:n_threads": 0.117893300670187,
+   "dyn:busy_threads": 0.03779281761950237,
+   "dyn:rss_mb": 0.05366692180461108,
+   "dyn:vctx_rate": 0.0397944711762257,
+   "dyn:ictx_rate": 0.028413067721134944,
+   "dyn:minflt_rate": 0.007688447735395343,
+   "dyn:majflt_rate": 4.145730230220579e-06,
+   "dyn:rchar_rate": 0.0019847145611375794,
+   "dyn:wchar_rate": -0.0038662685503876304,
+   "dyn:rbytes_rate": 0.008520233749763406,
+   "dyn:wbytes_rate": 0.007169015713023974,
+   "dyn:n_fds": 0.1706769707935134,
+   "dyn:n_sock": 0.04935709223719975,
+   "dyn:n_tcp_est": 0.11428957886309021,
+   "dyn:n_remote_nonstd": 0.047736193650250947,
+   "static:has_exe": 9.73882000572246e-05,
+   "static:exe_deleted": 0.017656664461899396,
+   "static:exe_in_tmp": 0.0005523753620835237,
+   "static:exe_hidden_dir": 0.011765572574525152,
+   "static:comm_exe_mismatch": -0.0027619718964855267,
+   "static:kname": 0.018709113847855896,
+   "static:kname_has_exe": -0.007489272080869469,
+   "static:ppid_is_kthreadd": 0.0,
+   "static:cmd_brackets": -0.001853403429807443,
+   "static:parent_is_shell": 0.0015272424685974784,
+   "static:pkg_owned_yes": 0.035191182910129015,
+   "static:pkg_owned_no": 0.003217183846604854,
+   "static:pkg_owned_unknown": 0.013920322492504411,
+   "static:uid0": -0.0036328918712706937
+  },
+  "rf_shap_top": {
+   "min_cpu_pct": 0.04467537907171595,
+   "mean_cpu_pct": 0.04417316225904441,
+   "exe_deleted": 0.039796770725823,
+   "last_cpu_pct": 0.028725234344255952,
+   "mean_n_threads": 0.028521110070364834,
+   "min_n_threads": 0.027210275247459524,
+   "pkg_owned_no": 0.02705810446601797,
+   "last_n_threads": 0.023918182588547235,
+   "last_n_fds": 0.021333248834721104,
+   "max_n_threads": 0.02116188889601857,
+   "max_cpu_pct": 0.0208898470404696,
+   "max_n_fds": 0.018425706273312276,
+   "min_n_tcp_est": 0.017951679395011997,
+   "exe_hidden_dir": 0.017757883108462463,
+   "std_rchar_rate": 0.01476834837240368
+  }
+ },
+ "_multi_seed_summary": {
+  "RandomForest": {
+   "precision": {
+    "mean": 1.0,
+    "std": 0.0
+   },
+   "recall": {
+    "mean": 0.44321443214432144,
+    "std": 0.004528643303479819
+   },
+   "f1": {
+    "mean": 0.6141909060329901,
+    "std": 0.0043467006435892255
+   },
+   "fpr": {
+    "mean": 0.0,
+    "std": 0.0
+   },
+   "roc_auc": {
+    "mean": 1.0,
+    "std": 0.0
+   },
+   "pr_auc": {
+    "mean": 1.0,
+    "std": 0.0
+   }
+  },
+  "LSTM (dyn+static)": {
+   "precision": {
+    "mean": 1.0,
+    "std": 0.0
+   },
+   "recall": {
+    "mean": 0.7232472324723247,
+    "std": 0.049781319421520455
+   },
+   "f1": {
+    "mean": 0.8384497615377101,
+    "std": 0.03290912394140381
+   },
+   "fpr": {
+    "mean": 0.0,
+    "std": 0.0
+   },
+   "roc_auc": {
+    "mean": 0.9760558010524437,
+    "std": 0.026747672185375753
+   },
+   "pr_auc": {
+    "mean": 0.9077643722122238,
+    "std": 0.06520098633000392
+   }
+  },
+  "LSTM (dyn only)": {
+   "precision": {
+    "mean": 0.77343790302361,
+    "std": 0.17335921068962096
+   },
+   "recall": {
+    "mean": 0.7876178761787619,
+    "std": 0.010109740062269746
+   },
+   "f1": {
+    "mean": 0.7709866035890097,
+    "std": 0.09078943708268834
+   },
+   "fpr": {
+    "mean": 0.006893730795323038,
+    "std": 0.005859042486316227
+   },
+   "roc_auc": {
+    "mean": 0.9394018983587418,
+    "std": 0.08362808014791069
+   },
+   "pr_auc": {
+    "mean": 0.7800245890011608,
+    "std": 0.2278038008259705
+   }
+  }
+ },
+ "_dataset": {
+  "windows_total": 46424,
+  "train": 9321,
+  "val": 2878,
+  "test": 34225,
+  "pos_train": 834,
+  "pos_test": 813,
+  "miner_instances_test": 13,
+  "window_s": 20
+ }
+}

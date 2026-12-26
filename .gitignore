@@ -1,0 +1,17 @@
+# Virtual environments
+.venv/
+venv/
+
+# Word documents
+*.doc
+*.docx
+
+# Node dependencies
+node_modules/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# macOS metadata
+.DS_Store

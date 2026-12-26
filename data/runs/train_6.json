@@ -1,0 +1,99 @@
+{
+ "session": "train_6",
+ "split": "train",
+ "seed": 6,
+ "duration": 240,
+ "t0": 1798219339.6572177,
+ "events": [
+  {
+   "type": "miner",
+   "id": "m2",
+   "name": "kworker/u8:1",
+   "kind": "kernel",
+   "install": "fileless",
+   "threads": 4,
+   "duty": 60,
+   "login_pause": false,
+   "port": 3333,
+   "bracket": true,
+   "dir": "/var/tmp/.cache",
+   "start": 31.5,
+   "ttl": 116
+  },
+  {
+   "type": "miner",
+   "id": "m0",
+   "name": "kdevtmpfsi",
+   "kind": "kernel",
+   "install": "fileless",
+   "threads": 2,
+   "duty": 100,
+   "login_pause": false,
+   "port": 3333,
+   "bracket": true,
+   "dir": "/var/lib/.dbus",
+   "start": 57.4,
+   "ttl": 140
+  },
+  {
+   "type": "miner",
+   "id": "m1",
+   "name": "sshd",
+   "kind": "service",
+   "install": "fileless",
+   "threads": 2,
+   "duty": 40,
+   "login_pause": false,
+   "port": 3333,
+   "bracket": false,
+   "dir": "/var/tmp/.cache",
+   "start": 76.9,
+   "ttl": 134
+  },
+  {
+   "type": "benign",
+   "id": "b0",
+   "workload": "gcc_build",
+   "start": 85.5,
+   "ttl": 38
+  },
+  {
+   "type": "benign",
+   "id": "b1",
+   "workload": "py_sieve",
+   "start": 134.5,
+   "ttl": 101
+  },
+  {
+   "type": "login",
+   "start": 146.1,
+   "ttl": 39
+  },
+  {
+   "type": "benign",
+   "id": "b3",
+   "workload": "py_sieve",
+   "start": 159.0,
+   "ttl": 81
+  },
+  {
+   "type": "login",
+   "start": 172.5,
+   "ttl": 44
+  },
+  {
+   "type": "benign",
+   "id": "b4",
+   "workload": "redis_bench",
+   "start": 179.1,
+   "ttl": 60
+  },
+  {
+   "type": "benign",
+   "id": "b2",
+   "workload": "openssl",
+   "start": 182.7,
+   "ttl": 57
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "session": "train_5",
+ "split": "train",
+ "seed": 5,
+ "duration": 240,
+ "t0": 1798219089.0816612,
+ "events": [
+  {
+   "type": "miner",
+   "id": "m0",
+   "name": "sshd",
+   "kind": "service",
+   "install": "fileless",
+   "threads": 3,
+   "duty": 100,
+   "login_pause": false,
+   "port": 3333,
+   "bracket": false,
+   "dir": "/var/lib/.dbus",
+   "start": 13.9,
+   "ttl": 161
+  },
+  {
+   "type": "benign",
+   "id": "b3",
+   "workload": "py_sieve",
+   "start": 34.9,
+   "ttl": 117
+  },
+  {
+   "type": "benign",
+   "id": "b0",
+   "workload": "xz",
+   "start": 40.2,
+   "ttl": 49
+  },
+  {
+   "type": "miner",
+   "id": "m2",
+   "name": "kdevtmpfsi",
+   "kind": "kernel",
+   "install": "fileless",
+   "threads": 2,
+   "duty": 100,
+   "login_pause": false,
+   "port": 3333,
+   "bracket": true,
+   "dir": "/tmp/.font-unix",
+   "start": 53.8,
+   "ttl": 117
+  },
+  {
+   "type": "miner",
+   "id": "m1",
+   "name": "kdevtmpfsi",
+   "kind": "kernel",
+   "install": "fileless",
+   "threads": 4,
+   "duty": 100,
+   "login_pause": false,
+   "port": 3333,
+   "bracket": true,
+   "dir": "/root/.cache/.x",
+   "start": 62.8,
+   "ttl": 134
+  },
+  {
+   "type": "login",
+   "start": 100.4,
+   "ttl": 48
+  },
+  {
+   "type": "benign",
+   "id": "b2",
+   "workload": "py_sieve",
+   "start": 103.5,
+   "ttl": 91
+  },
+  {
+   "type": "login",
+   "start": 127.2,
+   "ttl": 20
+  },
+  {
+   "type": "benign",
+   "id": "b1",
+   "workload": "stress_matrix",
+   "start": 167.5,
+   "ttl": 56
+  }
+ ]
+}

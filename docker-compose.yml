@@ -1,0 +1,24 @@
+# Lab terisolasi: jaringan internal tanpa akses internet.
+services:
+  fakepool:
+    build: {context: lab, dockerfile: Dockerfile.pool}
+    networks: [labnet]
+  victim:
+    build: {context: lab, dockerfile: Dockerfile}
+    hostname: web-prod-01
+    init: true
+    networks: [labnet]
+    volumes: ["./data:/data"]
+    cpus: 6
+    depends_on: [fakepool]
+  collector:
+    build: {context: collector, dockerfile: ../lab/Dockerfile.collector}
+    pid: host                 # melihat semua proses di VM Linux (termasuk kernel thread asli)
+    cap_add: [SYS_PTRACE]     # membaca /proc/<pid>/exe, io, environ milik proses lain
+    security_opt: ["apparmor:unconfined"]
+    network_mode: none
+    volumes: ["./data:/data"]
+    environment: {INTERVAL: "1.0"}
+networks:
+  labnet:
+    internal: true

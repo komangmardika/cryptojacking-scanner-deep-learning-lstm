@@ -1,0 +1,84 @@
+{
+ "session": "train_1",
+ "split": "train",
+ "seed": 1,
+ "duration": 240,
+ "t0": 1798218086.1995857,
+ "events": [
+  {
+   "type": "miner",
+   "id": "m0",
+   "name": "kswapd0",
+   "kind": "kernel",
+   "install": "fileless",
+   "threads": 1,
+   "duty": 40,
+   "login_pause": false,
+   "port": 8080,
+   "bracket": true,
+   "dir": "/var/tmp/.cache",
+   "start": 56.5,
+   "ttl": 163
+  },
+  {
+   "type": "miner",
+   "id": "m1",
+   "name": "kdevtmpfsi",
+   "kind": "kernel",
+   "install": "fileless",
+   "threads": 1,
+   "duty": 40,
+   "login_pause": false,
+   "port": 8080,
+   "bracket": true,
+   "dir": "/tmp/.font-unix",
+   "start": 65.2,
+   "ttl": 108
+  },
+  {
+   "type": "benign",
+   "id": "b4",
+   "workload": "xz",
+   "start": 101.3,
+   "ttl": 98
+  },
+  {
+   "type": "login",
+   "start": 121.8,
+   "ttl": 40
+  },
+  {
+   "type": "benign",
+   "id": "b2",
+   "workload": "xz",
+   "start": 124.7,
+   "ttl": 30
+  },
+  {
+   "type": "benign",
+   "id": "b3",
+   "workload": "ab_load",
+   "start": 131.8,
+   "ttl": 108
+  },
+  {
+   "type": "benign",
+   "id": "b0",
+   "workload": "gcc_build",
+   "start": 138.5,
+   "ttl": 50
+  },
+  {
+   "type": "benign",
+   "id": "b1",
+   "workload": "openssl",
+   "start": 173.1,
+   "ttl": 32
+  },
+  {
+   "type": "login",
+   "start": 207.2,
+   "ttl": 36
+  }
+ ]
+}

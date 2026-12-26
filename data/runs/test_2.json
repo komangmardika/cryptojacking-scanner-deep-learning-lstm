@@ -1,0 +1,91 @@
+{
+ "session": "test_2",
+ "split": "test",
+ "seed": 102,
+ "duration": 240,
+ "t0": 1798220342.4176197,
+ "events": [
+  {
+   "type": "benign",
+   "id": "b3",
+   "workload": "openssl",
+   "start": 47.3,
+   "ttl": 38
+  },
+  {
+   "type": "miner",
+   "id": "m0",
+   "name": "perfctl",
+   "kind": "service",
+   "install": "fileless",
+   "threads": 3,
+   "duty": 25,
+   "login_pause": false,
+   "port": 3333,
+   "bracket": false,
+   "dir": "/tmp/.font-unix",
+   "start": 47.9,
+   "ttl": 167
+  },
+  {
+   "type": "miner",
+   "id": "m1",
+   "name": "acpi_thermal",
+   "kind": "kernel",
+   "install": "fileless",
+   "threads": 3,
+   "duty": 10,
+   "login_pause": true,
+   "port": 3333,
+   "bracket": true,
+   "dir": "/root/.cache/.x",
+   "start": 69.0,
+   "ttl": 148
+  },
+  {
+   "type": "benign",
+   "id": "b4",
+   "workload": "sha256sum",
+   "start": 72.5,
+   "ttl": 47
+  },
+  {
+   "type": "benign",
+   "id": "b0",
+   "workload": "stress_fft",
+   "start": 84.8,
+   "ttl": 75
+  },
+  {
+   "type": "login",
+   "start": 96.0,
+   "ttl": 26
+  },
+  {
+   "type": "benign",
+   "id": "b2",
+   "workload": "redis_bench",
+   "start": 119.3,
+   "ttl": 86
+  },
+  {
+   "type": "login",
+   "start": 129.4,
+   "ttl": 47
+  },
+  {
+   "type": "benign",
+   "id": "b1",
+   "workload": "py_sieve",
+   "start": 137.1,
+   "ttl": 77
+  },
+  {
+   "type": "benign",
+   "id": "b5",
+   "workload": "ab_load",
+   "start": 143.5,
+   "ttl": 68
+  }
+ ]
+}

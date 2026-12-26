@@ -1,0 +1,3 @@
+FROM python:3.12-slim
+COPY fakepool.py /fakepool.py
+CMD ["python", "-u", "/fakepool.py"]

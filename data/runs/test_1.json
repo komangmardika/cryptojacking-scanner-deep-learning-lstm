@@ -1,0 +1,99 @@
+{
+ "session": "test_1",
+ "split": "test",
+ "seed": 101,
+ "duration": 240,
+ "t0": 1798220091.8915615,
+ "events": [
+  {
+   "type": "benign",
+   "id": "b0",
+   "workload": "py_sieve",
+   "start": 21.3,
+   "ttl": 104
+  },
+  {
+   "type": "miner",
+   "id": "m2",
+   "name": "kworker/1:0H",
+   "kind": "kernel",
+   "install": "fileless",
+   "threads": 2,
+   "duty": 50,
+   "login_pause": false,
+   "port": 8080,
+   "bracket": true,
+   "dir": "/var/tmp/.cache",
+   "start": 21.5,
+   "ttl": 153
+  },
+  {
+   "type": "miner",
+   "id": "m0",
+   "name": "acpi_thermal",
+   "kind": "kernel",
+   "install": "fileless",
+   "threads": 2,
+   "duty": 10,
+   "login_pause": true,
+   "port": 3333,
+   "bracket": true,
+   "dir": "/tmp/.font-unix",
+   "start": 22.5,
+   "ttl": 138
+  },
+  {
+   "type": "miner",
+   "id": "m1",
+   "name": "kworker/1:0H",
+   "kind": "kernel",
+   "install": "fileless",
+   "threads": 3,
+   "duty": 100,
+   "login_pause": true,
+   "port": 3333,
+   "bracket": true,
+   "dir": "/root/.cache/.x",
+   "start": 40.2,
+   "ttl": 154
+  },
+  {
+   "type": "benign",
+   "id": "b3",
+   "workload": "openssl",
+   "start": 77.7,
+   "ttl": 90
+  },
+  {
+   "type": "login",
+   "start": 85.6,
+   "ttl": 43
+  },
+  {
+   "type": "login",
+   "start": 125.4,
+   "ttl": 30
+  },
+  {
+   "type": "benign",
+   "id": "b1",
+   "workload": "sha256sum",
+   "start": 127.6,
+   "ttl": 109
+  },
+  {
+   "type": "benign",
+   "id": "b2",
+   "workload": "ab_load",
+   "start": 150.2,
+   "ttl": 50
+  },
+  {
+   "type": "benign",
+   "id": "b4",
+   "workload": "xz",
+   "start": 167.4,
+   "ttl": 49
+  }
+ ]
+}

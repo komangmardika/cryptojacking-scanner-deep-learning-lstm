@@ -1,0 +1,1 @@
+[detector] membaca /Users/powerkomang/stikom/semester1/advanced_security_system/data/raw/telemetry_1798223093.csv | W=20s threshold=0.886

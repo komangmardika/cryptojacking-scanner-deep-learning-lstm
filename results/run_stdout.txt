@@ -1,0 +1,71 @@
+windows: (46424, 20, 16) | per split/group:
+ split  group       
+test   benign          32180
+       benign_heavy     1232
+       miner             813
+train  benign           7195
+       benign_heavy     1292
+       miner             834
+val    benign           2300
+       benign_heavy      217
+       miner             361
+miner instances per split:
+ split
+test     3
+train    3
+val      3
+train LSTM (dyn+static) seed=0
+  epoch 01 loss=0.8433 val_PR-AUC=0.9829
+  epoch 02 loss=0.1402 val_PR-AUC=0.9979
+  epoch 03 loss=0.0626 val_PR-AUC=1.0000
+  epoch 04 loss=0.0152 val_PR-AUC=1.0000
+  epoch 05 loss=0.0414 val_PR-AUC=1.0000
+  epoch 06 loss=0.0024 val_PR-AUC=1.0000
+  epoch 07 loss=0.0012 val_PR-AUC=1.0000
+  epoch 08 loss=0.0008 val_PR-AUC=1.0000
+train LSTM (dyn only) seed=0
+  epoch 01 loss=0.8906 val_PR-AUC=0.9979
+  epoch 02 loss=0.1172 val_PR-AUC=1.0000
+  epoch 03 loss=0.0138 val_PR-AUC=1.0000
+  epoch 04 loss=0.0044 val_PR-AUC=1.0000
+  epoch 05 loss=0.0029 val_PR-AUC=1.0000
+  epoch 06 loss=0.0204 val_PR-AUC=1.0000
+  epoch 07 loss=0.0016 val_PR-AUC=1.0000
+train LSTM (dyn+static) seed=1
+  epoch 01 loss=0.8773 val_PR-AUC=0.9994
+  epoch 02 loss=0.1374 val_PR-AUC=1.0000
+  epoch 03 loss=0.0591 val_PR-AUC=1.0000
+  epoch 04 loss=0.0087 val_PR-AUC=1.0000
+  epoch 05 loss=0.0048 val_PR-AUC=1.0000
+  epoch 06 loss=0.0030 val_PR-AUC=1.0000
+  epoch 07 loss=0.0061 val_PR-AUC=1.0000
+train LSTM (dyn only) seed=1
+  epoch 01 loss=0.8869 val_PR-AUC=1.0000
+  epoch 02 loss=0.1777 val_PR-AUC=1.0000
+  epoch 03 loss=0.0165 val_PR-AUC=1.0000
+  epoch 04 loss=0.0050 val_PR-AUC=1.0000
+  epoch 05 loss=0.0029 val_PR-AUC=1.0000
+  epoch 06 loss=0.0015 val_PR-AUC=1.0000
+train LSTM (dyn+static) seed=2
+  epoch 01 loss=0.9497 val_PR-AUC=1.0000
+  epoch 02 loss=0.1388 val_PR-AUC=1.0000
+  epoch 03 loss=0.0834 val_PR-AUC=1.0000
+  epoch 04 loss=0.0068 val_PR-AUC=1.0000
+  epoch 05 loss=0.0083 val_PR-AUC=1.0000
+  epoch 06 loss=0.0044 val_PR-AUC=1.0000
+train LSTM (dyn only) seed=2
+  epoch 01 loss=0.9026 val_PR-AUC=0.9972
+  epoch 02 loss=0.1266 val_PR-AUC=1.0000
+  epoch 03 loss=0.0080 val_PR-AUC=1.0000
+  epoch 04 loss=0.0026 val_PR-AUC=1.0000
+  epoch 05 loss=0.0014 val_PR-AUC=1.0000
+  epoch 06 loss=0.0009 val_PR-AUC=1.0000
+  epoch 07 loss=0.0152 val_PR-AUC=1.0000
+            model     P     R    F1   FPR  ROC-AUC  PR-AUC  S1_full_cpu  S2_throttle_50  S2_throttle_25  S2_throttle_10  S3_paused_login  S4_kernel_name  S4_service_fileless  S4_service_installed  FPR_heavy  lat_med_s det_inst
+     Rule-CPU>50% 0.336 0.403 0.367 0.019      NaN     NaN        1.000           0.669           0.403           0.000            0.048           0.355                0.661                 0.150      0.320      20.07     7/13
+  Rule-Masquerade 0.571 0.902 0.699 0.016      NaN     NaN        1.000           0.568           1.000           1.000            0.860           1.000                1.000                 0.000      0.000      20.08    12/13
+  IsolationForest 0.212 0.272 0.238 0.025    0.900   0.148        0.958           0.568           0.110           0.000            0.039           0.256                0.437                 0.000      0.192      20.05     5/13
+     RandomForest 1.000 0.449 0.620 0.000    1.000   1.000        0.915           0.568           0.633           0.000            0.000           0.456                0.623                 0.000      0.000      20.07     7/13
+LSTM (dyn+static) 1.000 0.793 0.885 0.000    0.989   0.864        1.000           0.966           0.957           0.986            0.275           0.747                0.973                 0.700      0.000      20.07    13/13
+  LSTM (dyn only) 0.991 0.786 0.877 0.000    1.000   0.988        1.000           0.975           0.917           0.986            0.300           0.744                0.934                 0.738      0.000      20.07    13/13
+ Hybrid LSTM+Rule 0.589 0.970 0.733 0.016      NaN     NaN        1.000           0.966           1.000           1.000            0.903           1.000                1.000                 0.700      0.000      20.07    13/13

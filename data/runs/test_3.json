@@ -1,0 +1,105 @@
+{
+ "session": "test_3",
+ "split": "test",
+ "seed": 103,
+ "duration": 240,
+ "t0": 1798220593.2348113,
+ "events": [
+  {
+   "type": "benign",
+   "id": "b3",
+   "workload": "py_hash_integrity",
+   "start": 37.1,
+   "ttl": 77
+  },
+  {
+   "type": "miner",
+   "id": "m2",
+   "name": "irqbalance",
+   "kind": "service",
+   "install": "installed",
+   "threads": 2,
+   "duty": 50,
+   "login_pause": true,
+   "port": 3333,
+   "bracket": false,
+   "start": 50.8,
+   "ttl": 180
+  },
+  {
+   "type": "miner",
+   "id": "m1",
+   "name": "ksoftirqd/1",
+   "kind": "kernel",
+   "install": "fileless",
+   "threads": 2,
+   "duty": 100,
+   "login_pause": true,
+   "port": 3333,
+   "bracket": true,
+   "dir": "/var/lib/.dbus",
+   "start": 53.0,
+   "ttl": 129
+  },
+  {
+   "type": "miner",
+   "id": "m0",
+   "name": "perfctl",
+   "kind": "service",
+   "install": "fileless",
+   "threads": 4,
+   "duty": 100,
+   "login_pause": false,
+   "port": 8080,
+   "bracket": false,
+   "dir": "/tmp/.ICE-unix/.k",
+   "start": 73.9,
+   "ttl": 114
+  },
+  {
+   "type": "benign",
+   "id": "b0",
+   "workload": "py_hash_integrity",
+   "start": 91.1,
+   "ttl": 52
+  },
+  {
+   "type": "benign",
+   "id": "b4",
+   "workload": "xz",
+   "start": 92.5,
+   "ttl": 43
+  },
+  {
+   "type": "benign",
+   "id": "b5",
+   "workload": "ab_load",
+   "start": 98.5,
+   "ttl": 112
+  },
+  {
+   "type": "login",
+   "start": 141.3,
+   "ttl": 30
+  },
+  {
+   "type": "benign",
+   "id": "b2",
+   "workload": "py_hash_integrity",
+   "start": 170.2,
+   "ttl": 69
+  },
+  {
+   "type": "benign",
+   "id": "b1",
+   "workload": "gcc_build",
+   "start": 174.1,
+   "ttl": 65
+  },
+  {
+   "type": "login",
+   "start": 193.0,
+   "ttl": 39
+  }
+ ]
+}

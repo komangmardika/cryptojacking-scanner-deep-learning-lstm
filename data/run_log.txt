@@ -1,0 +1,151 @@
+ Image advanced_security_system-fakepool Building 
+ Image advanced_security_system-victim Building 
+ Image advanced_security_system-collector Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.71kB done
+#1 DONE 0.0s
+
+#2 [victim internal] load build definition from Dockerfile
+#2 transferring dockerfile: 596B done
+#2 DONE 0.0s
+
+#3 [fakepool internal] load build definition from Dockerfile.pool
+#3 transferring dockerfile: 131B done
+#3 DONE 0.0s
+
+#4 [collector internal] load build definition from Dockerfile.collector
+#4 transferring dockerfile: 146B done
+#4 DONE 0.0s
+
+#5 [collector internal] load metadata for docker.io/library/python:3.12-slim
+#5 ...
+
+#6 [victim internal] load metadata for docker.io/library/ubuntu:24.04
+#6 DONE 1.0s
+
+#7 [victim internal] load .dockerignore
+#7 transferring context: 2B done
+#7 DONE 0.0s
+
+#8 [victim 1/5] FROM docker.io/library/ubuntu:24.04@sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09
+#8 resolve docker.io/library/ubuntu:24.04@sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09 0.0s done
+#8 DONE 0.0s
+
+#9 [victim internal] load build context
+#9 transferring context: 67B done
+#9 DONE 0.0s
+
+#10 [victim 2/5] RUN apt-get update && apt-get install -y --no-install-recommends       nginx redis-server cron rsyslog python3 gcc libc6-dev make xz-utils openssl       stress-ng curl apache2-utils procps ca-certificates     && rm -rf /var/lib/apt/lists/*
+#10 CACHED
+
+#11 [victim 4/5] COPY miner_sim.c orchestrate.py ./
+#11 CACHED
+
+#12 [victim 3/5] WORKDIR /opt/lab
+#12 CACHED
+
+#13 [victim 5/5] RUN gcc -O2 -pthread -o /opt/lab/miner_sim miner_sim.c
+#13 CACHED
+
+#14 [victim] exporting to image
+#14 exporting layers done
+#14 exporting manifest sha256:2747c97886f9b5e98bda49e5c225c42e0df925b51b70aeca3e32e9e07e1e0eb6 done
+#14 exporting config sha256:d492d0bb25910efa34bbc5cb21b591df9c7881dc24cd853b8a1fe51093b3b8ed done
+#14 exporting attestation manifest sha256:d057027a07e798c39584e4adfeb8e4f0d5c03b0945a3b83cbd3bd082d821b29d 0.0s done
+#14 exporting manifest list sha256:1f74ef0f17001bbb0ff633de663bac4ea7b175b7488d6e8dd7ec9131f6eb62d1 0.0s done
+#14 naming to docker.io/library/advanced_security_system-victim:latest
+#14 naming to docker.io/library/advanced_security_system-victim:latest done
+#14 unpacking to docker.io/library/advanced_security_system-victim:latest done
+#14 DONE 0.1s
+
+#15 [victim] resolving provenance for metadata file
+#15 DONE 0.0s
+
+#5 [collector internal] load metadata for docker.io/library/python:3.12-slim
+#5 DONE 1.4s
+
+#7 [fakepool internal] load .dockerignore
+#7 CACHED
+
+#16 [collector internal] load .dockerignore
+#16 transferring context: 2B done
+#16 DONE 0.0s
+
+#17 [collector 1/2] FROM docker.io/library/python:3.12-slim@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76
+#17 resolve docker.io/library/python:3.12-slim@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 0.0s done
+#17 DONE 0.0s
+
+#18 [fakepool internal] load build context
+#18 transferring context: 1.74kB done
+#18 DONE 0.0s
+
+#19 [fakepool 2/2] COPY fakepool.py /fakepool.py
+#19 CACHED
+
+#20 [collector internal] load build context
+#20 transferring context: 32B done
+#20 DONE 0.0s
+
+#21 [collector 2/3] WORKDIR /opt/collector
+#21 CACHED
+
+#22 [collector 3/3] COPY collect.py ./
+#22 CACHED
+
+#23 [fakepool] exporting to image
+#23 exporting layers done
+#23 exporting manifest sha256:88fe09b52720b75a83f66d36b7a6ec1a923dfdc510e27f0dd9120975ba89e548 done
+#23 exporting config sha256:cc03523404bc38297f6f2e4255b54ddfafceb34eecfee16ae391024e0804aaa6 done
+#23 exporting attestation manifest sha256:06347745b40c80949de93dd0ebbc58d21539018b00494afa62bd4efef34e8d89 0.0s done
+#23 exporting manifest list sha256:d9be41216450066b7ca08ff060226311a920981b2794637cd606246ef6b2b8fd 0.0s done
+#23 naming to docker.io/library/advanced_security_system-fakepool:latest
+#23 naming to docker.io/library/advanced_security_system-fakepool:latest done
+#23 unpacking to docker.io/library/advanced_security_system-fakepool:latest 0.0s done
+#23 DONE 0.1s
+
+#24 [collector] exporting to image
+#24 exporting layers done
+#24 exporting manifest sha256:e8f28d27ca21f0b722273eb6d17c4e75e9b1ff3256443d5ab424100059e08de5 done
+#24 exporting config sha256:f0110dfdfa2be1fce4218d213e858082f6111138194be61c87ba17ed79d5ae98 done
+#24 exporting attestation manifest sha256:e40c495f11d3b8b0ada6d4860689d3b393d6f0d2383fd18ef0ce61e4265bfdab 0.0s done
+#24 exporting manifest list sha256:913e083f64425b023a71d68e1b9fab443921445a6e255d4a3a291908f6af9191 0.0s done
+#24 naming to docker.io/library/advanced_security_system-collector:latest done
+#24 unpacking to docker.io/library/advanced_security_system-collector:latest done
+#24 DONE 0.1s
+
+#25 [fakepool] resolving provenance for metadata file
+#25 DONE 0.1s
+
+#26 [collector] resolving provenance for metadata file
+#26 DONE 0.0s
+ Image advanced_security_system-fakepool Built 
+ Image advanced_security_system-victim Built 
+ Image advanced_security_system-collector Built 
+ Container advanced_security_system-fakepool-1 Recreate 
+ Container advanced_security_system-collector-1 Recreate 
+ Container advanced_security_system-collector-1 Recreated 
+ Container advanced_security_system-fakepool-1 Recreated 
+ Container advanced_security_system-victim-1 Recreate 
+ Container advanced_security_system-victim-1 Recreated 
+ Container advanced_security_system-fakepool-1 Starting 
+ Container advanced_security_system-collector-1 Starting 
+ Container advanced_security_system-collector-1 Started 
+ Container advanced_security_system-fakepool-1 Started 
+ Container advanced_security_system-victim-1 Starting 
+ Container advanced_security_system-victim-1 Started 
+== train_1
+== train_2
+== train_3
+== train_4
+== train_5
+== train_6
+== train_7
+== train_8
+== test_1
+== test_2
+== test_3
+== test_4
+== test_5
+ Container advanced_security_system-collector-1 Stopping 
+ Container advanced_security_system-collector-1 Stopped 
+done

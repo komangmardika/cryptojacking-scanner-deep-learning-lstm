@@ -1,0 +1,76 @@
+{
+ "session": "train_4",
+ "split": "train",
+ "seed": 4,
+ "duration": 240,
+ "t0": 1798218838.4105332,
+ "events": [
+  {
+   "type": "miner",
+   "id": "m0",
+   "name": "dbus-daemon",
+   "kind": "service",
+   "install": "installed",
+   "threads": 3,
+   "duty": 100,
+   "login_pause": false,
+   "port": 3333,
+   "bracket": false,
+   "start": 10.3,
+   "ttl": 154
+  },
+  {
+   "type": "benign",
+   "id": "b2",
+   "workload": "sha256sum",
+   "start": 16.6,
+   "ttl": 84
+  },
+  {
+   "type": "benign",
+   "id": "b1",
+   "workload": "gcc_build",
+   "start": 55.6,
+   "ttl": 108
+  },
+  {
+   "type": "miner",
+   "id": "m1",
+   "name": "dbus-daemon",
+   "kind": "service",
+   "install": "fileless",
+   "threads": 4,
+   "duty": 60,
+   "login_pause": false,
+   "port": 443,
+   "bracket": false,
+   "dir": "/var/lib/.dbus",
+   "start": 70.3,
+   "ttl": 122
+  },
+  {
+   "type": "benign",
+   "id": "b3",
+   "workload": "ab_load",
+   "start": 97.1,
+   "ttl": 46
+  },
+  {
+   "type": "login",
+   "start": 140.2,
+   "ttl": 22
+  },
+  {
+   "type": "benign",
+   "id": "b0",
+   "workload": "gcc_build",
+   "start": 153.7,
+   "ttl": 47
+  },
+  {
+   "type": "login",
+   "start": 206.6,
+   "ttl": 45
+  }
+ ]
+}
