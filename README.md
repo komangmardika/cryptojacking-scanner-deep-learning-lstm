@@ -192,20 +192,7 @@ Sample JSONL output (`tier: 1`, 10% throttled miner):
 
 ---
 
-### Step 7: Build Word Reports (Optional) and Clean Up
-
-To generate the Word reports (excluded from Git via `.gitignore`):
-
-```bash
-cd report && npm install && cd ..
-
-# Standard report from LAPORAN.md
-node report/build_docx.js LAPORAN.md LAPORAN.docx
-
-# 2-column IEEE conference paper format
-node report/build_ieee.js uas.docx
-```
-
+### Step 7: Clean Up
 Stop and remove the Docker lab containers when done:
 
 ```bash
